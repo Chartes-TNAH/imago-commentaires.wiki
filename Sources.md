@@ -1,1 +1,11 @@
 http://blogs.getty.edu/iris/30000-getty-museum-images-published-iiif/
+
+modèle de données : shared canvas : http://iiif.io/model/shared-canvas/1.0/
+
+API image : http://iiif.io/api/image/2.1/#status-of-this-document
+
+API presentation : http://iiif.io/api/presentation/2.1/
+
+API content search : http://iiif.io/api/search/1.0/
+
+API authentification : http://iiif.io/api/auth/1.0/
