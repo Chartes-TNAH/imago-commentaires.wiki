@@ -1,5 +1,8 @@
 http://blogs.getty.edu/iris/30000-getty-museum-images-published-iiif/
 
+Comprendre IIIF et l'interopérabilité des bibliothèques numériques : 
+https://insula.univ-lille3.fr/2016/11/comprendre-iiif-interoperabilite-bibliotheques-numeriques/
+
 modèle de données : shared canvas : http://iiif.io/model/shared-canvas/1.0/
 
 API image : http://iiif.io/api/image/2.1/#status-of-this-document
