@@ -12,3 +12,5 @@ API presentation : http://iiif.io/api/presentation/2.1/
 API content search : http://iiif.io/api/search/1.0/
 
 API authentification : http://iiif.io/api/auth/1.0/
+
+https://www.gloomaps.com/tkWjHc6Rao
