@@ -20,4 +20,5 @@ API IIIF de Gallica : http://api.bnf.fr/api-iiif-de-recuperation-des-images-de-g
 http://geobib.fr/blog/2017-12-06-telechargement-gallica
 
 structure manifeste bnf : https://www.gloomaps.com/tNjiT3h2YX
+
 exemple de fichier Json de Gallica (BnF) - obtenu par http://gallica.bnf.fr/iiif/ark:/12148/{ARK_Name}/manifest.json : http://gallica.bnf.fr/iiif/ark:/12148/btv1b8453687c/manifest.json
