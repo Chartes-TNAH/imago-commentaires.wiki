@@ -13,8 +13,10 @@ API content search : http://iiif.io/api/search/1.0/
 
 API authentification : http://iiif.io/api/auth/1.0/
 
-https://www.gloomaps.com/tkWjHc6Rao
+Plan du site : https://www.gloomaps.com/tkWjHc6Rao
 
 API IIIF de Gallica : http://api.bnf.fr/api-iiif-de-recuperation-des-images-de-gallica
 
 http://geobib.fr/blog/2017-12-06-telechargement-gallica
+
+structure manifeste bnf : https://www.gloomaps.com/tNjiT3h2YX
